@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">BisaDong</string>
+    <string name="action_create">Tambah Data</string>
+    <string name="action_search">Cari</string>
+    <string name="hint_search">Cari data...</string>
+    <string name="label_nama">Nama</string>
+    <string name="label_alamat">Alamat</string>
+    <string name="label_jenis_kelamin">Jenis Kelamin</string>
+    <string name="label_tanggal_lahir">Tanggal Lahir</string>
+    <string name="label_nomor_hp">Nomor HP</string>
+    <string name="label_agama">Agama</string>
+    <string name="label_email">Email</string>
+    <string name="label_cita_cita">Cita-cita</string>
+    <string name="label_hobi">Hobi</string>
+    <string name="label_nama_orang_tua">Nama Orang Tua</string>
+    <string name="hint_nama">Masukkan nama</string>
+    <string name="hint_alamat">Masukkan alamat</string>
+    <string name="hint_tanggal_lahir">Pilih tanggal lahir</string>
+    <string name="hint_nomor_hp">Masukkan nomor HP</string>
+    <string name="hint_email">Masukkan email</string>
+    <string name="hint_cita_cita">Masukkan cita-cita</string>
+    <string name="hint_hobi">Masukkan hobi</string>
+    <string name="hint_nama_orang_tua">Masukkan nama orang tua</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_update">Update</string>
+    <string name="btn_hapus">Hapus</string>
+    <string name="btn_kembali">Kembali</string>
+    <string name="title_create">Tambah Data Baru</string>
+    <string name="title_view">Lihat Data</string>
+    <string name="title_edit">Edit Data</string>
+    <string name="title_main">Data Pengguna</string>
+    <string name="confirm_delete">Apakah Anda yakin ingin menghapus data ini?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="data_saved">Data berhasil disimpan</string>
+    <string name="data_updated">Data berhasil diupdate</string>
+    <string name="data_deleted">Data berhasil dihapus</string>
+    <string name="error_field">Field ini harus diisi</string>
+    <string name="laki_laki">Laki-laki</string>
+    <string name="perempuan">Perempuan</string>
+    <string-array name="agama_array">
+        <item>Islam</item>
+        <item>Kristen</item>
+        <item>Katholik</item>
+        <item>Konghuchu</item>
+        <item>Hindu</item>
+        <item>Buddha</item>
+    </string-array>
+</resources>
